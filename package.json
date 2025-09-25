@@ -17,6 +17,7 @@
     "del-cli": "^1.1.0"
   },
   "dependencies": {
+    "axios": "^1.12.2",
     "express": "^4.16.1",
     "request": "^2.83.0"
   }
